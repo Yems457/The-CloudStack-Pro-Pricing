@@ -1,6 +1,6 @@
 # The-CloudStack-Pro-Pricing.
 
-## Vision $ Mission
+## Vision & Mission
 To be the world’s most trusted online destination for innovative technology, empowering people to enhance their daily lives through seamless digital connectivity
 
 ## Key Features
