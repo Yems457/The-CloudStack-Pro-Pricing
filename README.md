@@ -9,7 +9,7 @@ To be the world’s most trusted online destination for innovative technology, e
 ### Installation
   Clone the repository
    ```sh
-   git clone https://github.com/Yems457/ElectroMart.git
+   git clone https://yems457.github.io/The-CloudStack-Pro-Pricing/
    ```
 
 ## Usage
